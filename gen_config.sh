@@ -9,7 +9,7 @@ package="$1"
 MSYSTEM="$2"
 
 case "$MSYSTEM" in
-  MINGW32|MINGW64|CLANG32|CLANG64|CLANGARM64|MINGW32|MINGW64)
+  MINGW32|MINGW64|CLANG32|CLANG64|CLANGARM64|UCRT64)
     ;;
   *)
     echo "Unsupported or unrecognised Environment: $MSYSTEM">&2
